@@ -1,0 +1,5718 @@
+{
+"motion": {
+"name": "motion",
+"folder": "Built-in",
+"kind": "Video",
+"params": {
+"anchor": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"anti_flicker": {
+"Float": 0.0
+},
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"rotation": {
+"Float": 0.0
+},
+"scale": {
+"Float": 100.0
+},
+"scale_width": {
+"Float": 100.0
+},
+"uniform_scale": {
+"Bool": true
+}
+}
+},
+"opacity": {
+"name": "opacity",
+"folder": "Built-in",
+"kind": "Video",
+"params": {
+"blend": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+}
+}
+},
+"time_remap": {
+"name": "time_remap",
+"folder": "Built-in",
+"kind": "Video",
+"params": {
+"speed": {
+"Float": 100.0
+}
+}
+},
+"extract": {
+"name": "Extract",
+"folder": "Video Effects/Adjust",
+"kind": "Video",
+"params": {
+"black": {
+"Float": 0.0
+},
+"invert": {
+"Bool": false
+},
+"softness": {
+"Float": 0.0
+},
+"white": {
+"Float": 255.0
+}
+}
+},
+"proc_amp": {
+"name": "ProcAmp",
+"folder": "Video Effects/Adjust",
+"kind": "Video",
+"params": {
+"brightness": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 100.0
+},
+"hue": {
+"Float": 0.0
+},
+"saturation": {
+"Float": 100.0
+}
+}
+},
+"channel_blur": {
+"name": "Channel Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"alpha": {
+"Float": 0.0
+},
+"blue": {
+"Float": 0.0
+},
+"dimensions": {
+"Choice": 0
+},
+"green": {
+"Float": 0.0
+},
+"red": {
+"Float": 0.0
+},
+"repeat_edge": {
+"Bool": false
+}
+}
+},
+"directional_blur": {
+"name": "Directional Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"direction": {
+"Float": 0.0
+},
+"length": {
+"Float": 0.0
+}
+}
+},
+"gaussian_blur": {
+"name": "Gaussian Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"blurriness": {
+"Float": 0.0
+},
+"dimensions": {
+"Choice": 0
+},
+"repeat_edge": {
+"Bool": false
+}
+}
+},
+"reduce_interlace_flicker": {
+"name": "Reduce Interlace Flicker",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"softness": {
+"Float": 0.0
+}
+}
+},
+"sharpen": {
+"name": "Sharpen",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+}
+}
+},
+"unsharp_mask": {
+"name": "Unsharp Mask",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 50.0
+},
+"radius": {
+"Float": 1.0
+},
+"threshold": {
+"Float": 0.0
+}
+}
+},
+"asc_cdl": {
+"name": "ASC CDL",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"b_offset": {
+"Float": 0.0
+},
+"b_power": {
+"Float": 1.0
+},
+"b_slope": {
+"Float": 1.0
+},
+"g_offset": {
+"Float": 0.0
+},
+"g_power": {
+"Float": 1.0
+},
+"g_slope": {
+"Float": 1.0
+},
+"r_offset": {
+"Float": 0.0
+},
+"r_power": {
+"Float": 1.0
+},
+"r_slope": {
+"Float": 1.0
+},
+"saturation": {
+"Float": 1.0
+}
+}
+},
+"brightness_contrast": {
+"name": "Brightness & Contrast",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"brightness": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 0.0
+}
+}
+},
+"lumetri": {
+"name": "Color Grading",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"basic_on": {
+"Bool": true
+},
+"blacks": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 0.0
+},
+"creative_on": {
+"Bool": true
+},
+"creative_sat": {
+"Float": 100.0
+},
+"curve_blue": {
+"Curve": [
+[
+0.0,
+0.0
+],
+[
+1.0,
+1.0
+]
+]
+},
+"curve_green": {
+"Curve": [
+[
+0.0,
+0.0
+],
+[
+1.0,
+1.0
+]
+]
+},
+"curve_luma": {
+"Curve": [
+[
+0.0,
+0.0
+],
+[
+1.0,
+1.0
+]
+]
+},
+"curve_red": {
+"Curve": [
+[
+0.0,
+0.0
+],
+[
+1.0,
+1.0
+]
+]
+},
+"curves_hdr_range": {
+"Float": 1000.0
+},
+"curves_on": {
+"Bool": true
+},
+"exposure": {
+"Float": 0.0
+},
+"faded_film": {
+"Float": 0.0
+},
+"hdr_specular": {
+"Float": 0.0
+},
+"hdr_white": {
+"Float": 1000.0
+},
+"highlight_tint": {
+"Color": [
+0.5,
+0.5,
+0.5,
+1.0
+]
+},
+"highlights": {
+"Float": 0.0
+},
+"hsl_blur": {
+"Float": 0.0
+},
+"hsl_denoise": {
+"Float": 0.0
+},
+"hsl_hue": {
+"Float": 0.0
+},
+"hsl_hue_range": {
+"Float": 30.0
+},
+"hsl_hue_shift": {
+"Float": 0.0
+},
+"hsl_luma_max": {
+"Float": 95.0
+},
+"hsl_luma_min": {
+"Float": 5.0
+},
+"hsl_on": {
+"Bool": false
+},
+"hsl_sat": {
+"Float": 100.0
+},
+"hsl_sat_min": {
+"Float": 10.0
+},
+"hsl_show_mask": {
+"Choice": 0
+},
+"hsl_soft": {
+"Float": 20.0
+},
+"hsl_temp": {
+"Float": 0.0
+},
+"hsl_tint": {
+"Float": 0.0
+},
+"hue_vs_hue": {
+"Curve": []
+},
+"hue_vs_luma": {
+"Curve": []
+},
+"hue_vs_sat": {
+"Curve": []
+},
+"input_lut": {
+"Text": ""
+},
+"look": {
+"Choice": 0
+},
+"look_intensity": {
+"Float": 100.0
+},
+"look_lut": {
+"Text": ""
+},
+"luma_vs_sat": {
+"Curve": []
+},
+"sat_vs_sat": {
+"Curve": []
+},
+"saturation": {
+"Float": 100.0
+},
+"shadow_tint": {
+"Color": [
+0.5,
+0.5,
+0.5,
+1.0
+]
+},
+"shadows": {
+"Float": 0.0
+},
+"sharpen": {
+"Float": 0.0
+},
+"temperature": {
+"Float": 0.0
+},
+"tint": {
+"Float": 0.0
+},
+"vibrance": {
+"Float": 0.0
+},
+"vignette_amount": {
+"Float": 0.0
+},
+"vignette_feather": {
+"Float": 50.0
+},
+"vignette_midpoint": {
+"Float": 50.0
+},
+"vignette_on": {
+"Bool": true
+},
+"vignette_roundness": {
+"Float": 0.0
+},
+"wheel_highlights": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"wheel_highlights_l": {
+"Float": 0.0
+},
+"wheel_midtones": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"wheel_midtones_l": {
+"Float": 0.0
+},
+"wheel_shadows": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"wheel_shadows_l": {
+"Float": 0.0
+},
+"wheels_on": {
+"Bool": true
+},
+"whites": {
+"Float": 0.0
+}
+}
+},
+"magnify": {
+"name": "Magnify",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"feather": {
+"Float": 0.0
+},
+"magnification": {
+"Float": 200.0
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"shape": {
+"Choice": 0
+},
+"size": {
+"Float": 100.0
+}
+}
+},
+"turbulent_displace": {
+"name": "Turbulent Displace",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 50.0
+},
+"antialias": {
+"Choice": 0
+},
+"complexity": {
+"Float": 1.0
+},
+"cycle": {
+"Bool": false
+},
+"cycle_revs": {
+"Float": 1.0
+},
+"displacement": {
+"Choice": 0
+},
+"evolution": {
+"Float": 0.0
+},
+"offset": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"pinning": {
+"Choice": 1
+},
+"seed": {
+"Float": 0.0
+},
+"size": {
+"Float": 100.0
+}
+}
+},
+"warp_stabilizer": {
+"name": "Warp Stabilizer",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"action_safe": {
+"Float": 0.0
+},
+"additional_scale": {
+"Float": 100.0
+},
+"crop_less": {
+"Float": 50.0
+},
+"detailed": {
+"Bool": false
+},
+"framing": {
+"Choice": 2
+},
+"max_scale": {
+"Float": 150.0
+},
+"method": {
+"Choice": 1
+},
+"preserve_scale": {
+"Bool": false
+},
+"result": {
+"Choice": 0
+},
+"smoothness": {
+"Float": 50.0
+}
+}
+},
+"wave_warp": {
+"name": "Wave Warp",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"direction": {
+"Float": 90.0
+},
+"height": {
+"Float": 10.0
+},
+"speed": {
+"Float": 1.0
+},
+"width": {
+"Float": 40.0
+}
+}
+},
+"four_color_gradient": {
+"name": "4-Color Gradient",
+"folder": "Video Effects/Generate",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 100.0
+},
+"c1": {
+"Color": [
+1.0,
+1.0,
+0.0,
+1.0
+]
+},
+"c2": {
+"Color": [
+0.0,
+1.0,
+0.0,
+1.0
+]
+},
+"c3": {
+"Color": [
+1.0,
+0.0,
+1.0,
+1.0
+]
+},
+"c4": {
+"Color": [
+0.0,
+0.0,
+1.0,
+1.0
+]
+},
+"opacity": {
+"Float": 100.0
+},
+"p1": {
+"Vec2": {
+"x": 208.0,
+"y": 116.0
+}
+},
+"p2": {
+"Vec2": {
+"x": 624.0,
+"y": 116.0
+}
+},
+"p3": {
+"Vec2": {
+"x": 208.0,
+"y": 348.0
+}
+},
+"p4": {
+"Vec2": {
+"x": 624.0,
+"y": 348.0
+}
+}
+}
+},
+"gradient": {
+"name": "Gradient",
+"folder": "Video Effects/Generate",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"end": {
+"Vec2": {
+"x": 416.0,
+"y": 464.0
+}
+},
+"end_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"midpoint": {
+"Float": 50.0
+},
+"scatter": {
+"Float": 0.0
+},
+"shape": {
+"Choice": 0
+},
+"start": {
+"Vec2": {
+"x": 416.0,
+"y": 0.0
+}
+},
+"start_color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+}
+}
+},
+"black_white": {
+"name": "Black & White",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {}
+},
+"channel_mix": {
+"name": "Channel Mix",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"bb": {
+"Float": 100.0
+},
+"bc": {
+"Float": 0.0
+},
+"bg": {
+"Float": 0.0
+},
+"br": {
+"Float": 0.0
+},
+"gb": {
+"Float": 0.0
+},
+"gc": {
+"Float": 0.0
+},
+"gg": {
+"Float": 100.0
+},
+"gr": {
+"Float": 0.0
+},
+"monochrome": {
+"Bool": false
+},
+"rb": {
+"Float": 0.0
+},
+"rc": {
+"Float": 0.0
+},
+"rg": {
+"Float": 0.0
+},
+"rr": {
+"Float": 100.0
+}
+}
+},
+"color_pass": {
+"name": "Color Pass",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+},
+"reverse": {
+"Bool": false
+},
+"similarity": {
+"Float": 10.0
+}
+}
+},
+"color_replace": {
+"name": "Color Replace",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"replace": {
+"Color": [
+0.0,
+0.0,
+1.0,
+1.0
+]
+},
+"similarity": {
+"Float": 10.0
+},
+"solid": {
+"Bool": false
+},
+"target": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+}
+}
+},
+"gamma_correction": {
+"name": "Gamma Correction",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"gamma": {
+"Float": 10.0
+}
+}
+},
+"vr_chromatic_aberrations": {
+"name": "VR Chromatic Aberrations",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"blue": {
+"Float": 0.0
+},
+"center_x": {
+"Float": 0.0
+},
+"center_y": {
+"Float": 0.0
+},
+"falloff": {
+"Float": 50.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"green": {
+"Float": 0.0
+},
+"inverse": {
+"Bool": false
+},
+"red": {
+"Float": 0.0
+}
+}
+},
+"vr_color_gradients": {
+"name": "VR Color Gradients",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 50.0
+},
+"c1": {
+"Color": [
+1.0,
+0.25,
+0.25,
+1.0
+]
+},
+"c2": {
+"Color": [
+0.25,
+1.0,
+0.4,
+1.0
+]
+},
+"c3": {
+"Color": [
+0.3,
+0.4,
+1.0,
+1.0
+]
+},
+"frame_layout": {
+"Choice": 0
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"p1_lat": {
+"Float": 20.0
+},
+"p1_lon": {
+"Float": -120.0
+},
+"p2_lat": {
+"Float": -20.0
+},
+"p2_lon": {
+"Float": 0.0
+},
+"p3_lat": {
+"Float": 20.0
+},
+"p3_lon": {
+"Float": 120.0
+}
+}
+},
+"vr_digital_glitch": {
+"name": "VR Digital Glitch",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"amplitude": {
+"Float": 0.0
+},
+"color": {
+"Float": 50.0
+},
+"distortion": {
+"Float": 20.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"rate": {
+"Float": 10.0
+},
+"scanlines": {
+"Float": 0.0
+},
+"seed": {
+"Float": 0.0
+}
+}
+},
+"vr_fractal_noise": {
+"name": "VR Fractal Noise",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"brightness": {
+"Float": 0.0
+},
+"complexity": {
+"Float": 6.0
+},
+"contrast": {
+"Float": 100.0
+},
+"evolution": {
+"Float": 0.0
+},
+"fractal_type": {
+"Choice": 0
+},
+"frame_layout": {
+"Choice": 0
+},
+"invert": {
+"Bool": false
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"scale": {
+"Float": 100.0
+}
+}
+},
+"vr_plane_to_sphere": {
+"name": "VR Plane to Sphere",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"feather": {
+"Float": 0.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"pan": {
+"Float": 0.0
+},
+"roll": {
+"Float": 0.0
+},
+"scale": {
+"Float": 60.0
+},
+"tilt": {
+"Float": 0.0
+}
+}
+},
+"vr_rotate_sphere": {
+"name": "VR Rotate Sphere",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"frame_layout": {
+"Choice": 0
+},
+"pan": {
+"Float": 0.0
+},
+"roll": {
+"Float": 0.0
+},
+"tilt": {
+"Float": 0.0
+}
+}
+},
+"vr_sharpen": {
+"name": "VR Sharpen",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+},
+"frame_layout": {
+"Choice": 0
+}
+}
+},
+"alpha_adjust": {
+"name": "Alpha Adjust",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"ignore": {
+"Bool": false
+},
+"invert": {
+"Bool": false
+},
+"mask_only": {
+"Bool": false
+},
+"opacity": {
+"Float": 100.0
+}
+}
+},
+"luma_key": {
+"name": "Luma Key",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"cutoff": {
+"Float": 0.0
+},
+"invert": {
+"Bool": false
+},
+"threshold": {
+"Float": 0.0
+}
+}
+},
+"track_matte": {
+"name": "Track Matte Key",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"composite": {
+"Choice": 0
+},
+"matte": {
+"Choice": 0
+},
+"reverse": {
+"Bool": false
+}
+}
+},
+"ultra_key": {
+"name": "Ultra Key",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"cc_hue": {
+"Float": 0.0
+},
+"cc_luminance": {
+"Float": 100.0
+},
+"cc_saturation": {
+"Float": 100.0
+},
+"choke": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 0.0
+},
+"desaturate": {
+"Float": 25.0
+},
+"highlight": {
+"Float": 10.0
+},
+"key_color": {
+"Color": [
+0.0,
+0.8,
+0.2,
+1.0
+]
+},
+"mid_point": {
+"Float": 50.0
+},
+"output": {
+"Choice": 0
+},
+"pedestal": {
+"Float": 10.0
+},
+"range": {
+"Float": 50.0
+},
+"setting": {
+"Choice": 0
+},
+"shadow": {
+"Float": 50.0
+},
+"soften": {
+"Float": 0.0
+},
+"spill": {
+"Float": 50.0
+},
+"spill_luma": {
+"Float": 50.0
+},
+"tolerance": {
+"Float": 50.0
+},
+"transparency": {
+"Float": 45.0
+}
+}
+},
+"lens_flare": {
+"name": "Lens Flare",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"brightness": {
+"Float": 100.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"color": {
+"Color": [
+1.0,
+0.9,
+0.75,
+1.0
+]
+},
+"ghosts": {
+"Float": 3.0
+},
+"lens_type": {
+"Choice": 0
+},
+"size": {
+"Float": 100.0
+}
+}
+},
+"light_leaks": {
+"name": "Light Leaks",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"c1": {
+"Color": [
+1.0,
+0.45,
+0.1,
+1.0
+]
+},
+"c2": {
+"Color": [
+1.0,
+0.15,
+0.35,
+1.0
+]
+},
+"direction": {
+"Float": 30.0
+},
+"intensity": {
+"Float": 70.0
+},
+"mode": {
+"Choice": 0
+},
+"scale": {
+"Float": 100.0
+},
+"seed": {
+"Float": 0.0
+},
+"speed": {
+"Float": 1.0
+}
+}
+},
+"volumetric_rays": {
+"name": "Volumetric Rays",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 116.0
+}
+},
+"color": {
+"Color": [
+1.0,
+0.95,
+0.8,
+1.0
+]
+},
+"intensity": {
+"Float": 100.0
+},
+"length": {
+"Float": 50.0
+},
+"only": {
+"Bool": false
+},
+"threshold": {
+"Float": 60.0
+}
+}
+},
+"basic_3d": {
+"name": "Basic 3D",
+"folder": "Video Effects/Perspective",
+"kind": "Video",
+"params": {
+"distance": {
+"Float": 0.0
+},
+"swivel": {
+"Float": 0.0
+},
+"tilt": {
+"Float": 0.0
+}
+}
+},
+"drop_shadow": {
+"name": "Drop Shadow",
+"folder": "Video Effects/Perspective",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+},
+"direction": {
+"Float": 135.0
+},
+"distance": {
+"Float": 5.0
+},
+"only": {
+"Bool": false
+},
+"opacity": {
+"Float": 50.0
+},
+"softness": {
+"Float": 0.0
+}
+}
+},
+"long_shadow": {
+"name": "Long Shadow",
+"folder": "Video Effects/Perspective",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 135.0
+},
+"color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+},
+"fade": {
+"Bool": true
+},
+"length": {
+"Float": 100.0
+},
+"only": {
+"Bool": false
+},
+"opacity": {
+"Float": 50.0
+}
+}
+},
+"mosaic": {
+"name": "Mosaic",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"horizontal": {
+"Float": 10.0
+},
+"sharp": {
+"Bool": false
+},
+"softness": {
+"Float": 0.0
+},
+"vertical": {
+"Float": 10.0
+}
+}
+},
+"rotate_3d": {
+"name": "3D Rotate",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"hide_back": {
+"Bool": false
+},
+"perspective": {
+"Float": 50.0
+},
+"rot_x": {
+"Float": 0.0
+},
+"rot_y": {
+"Float": 0.0
+},
+"rot_z": {
+"Float": 0.0
+},
+"z": {
+"Float": 0.0
+}
+}
+},
+"auto_reframe": {
+"name": "Auto Reframe",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"aspect": {
+"Choice": 0
+},
+"offset": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"preset": {
+"Choice": 1
+},
+"zoom": {
+"Float": 100.0
+}
+}
+},
+"camera_shake": {
+"name": "Camera Shake",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 20.0
+},
+"complexity": {
+"Float": 3.0
+},
+"frequency": {
+"Float": 4.0
+},
+"motion_blur": {
+"Float": 0.0
+},
+"rotation": {
+"Float": 1.0
+},
+"seed": {
+"Float": 0.0
+},
+"zoom": {
+"Float": 5.0
+}
+}
+},
+"horizontal_flip": {
+"name": "Horizontal Flip",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {}
+},
+"spacer": {
+"name": "Spacer",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"bottom": {
+"Float": 40.0
+},
+"color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+},
+"fill": {
+"Bool": false
+},
+"left": {
+"Float": 40.0
+},
+"radius": {
+"Float": 0.0
+},
+"right": {
+"Float": 40.0
+},
+"top": {
+"Float": 40.0
+},
+"uniform": {
+"Bool": true
+}
+}
+},
+"transform": {
+"name": "Transform",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"anchor": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"opacity": {
+"Float": 100.0
+},
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"rotation": {
+"Float": 0.0
+},
+"scale_height": {
+"Float": 100.0
+},
+"scale_width": {
+"Float": 100.0
+},
+"shutter_angle": {
+"Float": 180.0
+},
+"shutter_override": {
+"Bool": false
+},
+"skew": {
+"Float": 0.0
+},
+"skew_axis": {
+"Float": 0.0
+},
+"uniform_scale": {
+"Bool": true
+}
+}
+},
+"vertical_flip": {
+"name": "Vertical Flip",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {}
+},
+"auto_align": {
+"name": "Auto Align",
+"folder": "Video Effects/Utility",
+"kind": "Video",
+"params": {
+"horizontal": {
+"Choice": 2
+},
+"margin_x": {
+"Float": 0.0
+},
+"margin_y": {
+"Float": 0.0
+},
+"vertical": {
+"Choice": 2
+}
+}
+},
+"metadata_burnin": {
+"name": "Metadata & Timecode Burn-in",
+"folder": "Video Effects/Video",
+"kind": "Video",
+"params": {
+"alignment": {
+"Choice": 0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"opacity": {
+"Float": 60.0
+},
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"prefix": {
+"Text": ""
+},
+"size": {
+"Float": 6.0
+},
+"source": {
+"Choice": 0
+},
+"time_format": {
+"Choice": 0
+}
+}
+},
+"bevel_alpha": {
+"name": "Bevel Alpha",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": -60.0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"intensity": {
+"Float": 40.0
+},
+"thickness": {
+"Float": 2.0
+}
+}
+},
+"cell_pattern": {
+"name": "Cell Pattern",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"contrast": {
+"Float": 100.0
+},
+"disperse": {
+"Float": 1.0
+},
+"evolution": {
+"Float": 0.0
+},
+"invert": {
+"Bool": false
+},
+"offset": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"overflow": {
+"Choice": 0
+},
+"pattern": {
+"Choice": 0
+},
+"seed": {
+"Float": 0.0
+},
+"size": {
+"Float": 60.0
+}
+}
+},
+"change_to_color": {
+"name": "Change to Color",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"from": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+},
+"hue_tol": {
+"Float": 5.0
+},
+"softness": {
+"Float": 50.0
+},
+"to": {
+"Color": [
+0.0,
+0.0,
+1.0,
+1.0
+]
+}
+}
+},
+"checkerboard": {
+"name": "Checkerboard",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"anchor": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"feather": {
+"Float": 0.0
+},
+"height": {
+"Float": 64.0
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"square": {
+"Bool": true
+},
+"width": {
+"Float": 64.0
+}
+}
+},
+"clip_name": {
+"name": "Clip Name",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"size": {
+"Float": 15.0
+}
+}
+},
+"color_balance": {
+"name": "Color Balance",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"hi_b": {
+"Float": 0.0
+},
+"hi_g": {
+"Float": 0.0
+},
+"hi_r": {
+"Float": 0.0
+},
+"mid_b": {
+"Float": 0.0
+},
+"mid_g": {
+"Float": 0.0
+},
+"mid_r": {
+"Float": 0.0
+},
+"preserve": {
+"Bool": false
+},
+"shadow_b": {
+"Float": 0.0
+},
+"shadow_g": {
+"Float": 0.0
+},
+"shadow_r": {
+"Float": 0.0
+}
+}
+},
+"leave_color": {
+"name": "Leave Color",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+},
+"color": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+},
+"softness": {
+"Float": 0.0
+},
+"tolerance": {
+"Float": 15.0
+}
+}
+},
+"median": {
+"name": "Median",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"radius": {
+"Float": 0.0
+}
+}
+},
+"paint_bucket": {
+"name": "Paint Bucket",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+},
+"invert": {
+"Bool": false
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"point": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"selector": {
+"Choice": 0
+},
+"tolerance": {
+"Float": 10.0
+}
+}
+},
+"three_way_color": {
+"name": "Three-Way Color Corrector",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"hi_balance": {
+"Float": 0.0
+},
+"hi_hue": {
+"Float": 0.0
+},
+"hi_level": {
+"Float": 0.0
+},
+"hi_softness": {
+"Float": 30.0
+},
+"hi_threshold": {
+"Float": 66.0
+},
+"mid_balance": {
+"Float": 0.0
+},
+"mid_hue": {
+"Float": 0.0
+},
+"mid_level": {
+"Float": 0.0
+},
+"saturation": {
+"Float": 100.0
+},
+"shadow_balance": {
+"Float": 0.0
+},
+"shadow_hue": {
+"Float": 0.0
+},
+"shadow_level": {
+"Float": 0.0
+},
+"shadow_softness": {
+"Float": 30.0
+},
+"shadow_threshold": {
+"Float": 33.0
+}
+}
+},
+"alpha_glow": {
+"name": "Alpha Glow",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"brightness": {
+"Float": 252.0
+},
+"end_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"fade_out": {
+"Bool": true
+},
+"glow": {
+"Float": 30.0
+},
+"start_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"use_end": {
+"Bool": false
+}
+}
+},
+"camera_blur": {
+"name": "Camera Blur",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"percent": {
+"Float": 0.0
+}
+}
+},
+"directional_blur_legacy": {
+"name": "Directional Blur (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"direction": {
+"Float": 0.0
+},
+"length": {
+"Float": 0.0
+}
+}
+},
+"edge_feather": {
+"name": "Edge Feather",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+}
+}
+},
+"gaussian_blur_legacy": {
+"name": "Gaussian Blur (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"blurriness": {
+"Float": 0.0
+},
+"dimensions": {
+"Choice": 0
+}
+}
+},
+"gradient_wipe_legacy": {
+"name": "Gradient Wipe (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"completion": {
+"Float": 0.0
+},
+"invert": {
+"Bool": false
+},
+"layer": {
+"Choice": 0
+},
+"placement": {
+"Choice": 2
+},
+"softness": {
+"Float": 0.0
+}
+}
+},
+"linear_wipe_legacy": {
+"name": "Linear Wipe (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 90.0
+},
+"completion": {
+"Float": 0.0
+},
+"feather": {
+"Float": 0.0
+}
+}
+},
+"magnify_legacy": {
+"name": "Magnify (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"feather": {
+"Float": 0.0
+},
+"magnification": {
+"Float": 200.0
+},
+"mode": {
+"Choice": 0
+},
+"opacity": {
+"Float": 100.0
+},
+"shape": {
+"Choice": 0
+},
+"size": {
+"Float": 100.0
+}
+}
+},
+"mosaic_legacy": {
+"name": "Mosaic (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"horizontal": {
+"Float": 10.0
+},
+"sharp": {
+"Bool": false
+},
+"vertical": {
+"Float": 10.0
+}
+}
+},
+"noise_legacy": {
+"name": "Noise (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+},
+"clip": {
+"Bool": true
+},
+"color": {
+"Bool": true
+}
+}
+},
+"ramp": {
+"name": "Ramp",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"end": {
+"Vec2": {
+"x": 416.0,
+"y": 464.0
+}
+},
+"end_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"shape": {
+"Choice": 0
+},
+"start": {
+"Vec2": {
+"x": 416.0,
+"y": 0.0
+}
+},
+"start_color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+}
+}
+},
+"replicate": {
+"name": "Replicate",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"count": {
+"Float": 2.0
+}
+}
+},
+"twirl_legacy": {
+"name": "Twirl (Legacy)",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 50.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"radius": {
+"Float": 30.0
+}
+}
+},
+"levels": {
+"name": "Levels",
+"folder": "Video Effects/Adjust",
+"kind": "Video",
+"params": {
+"gamma": {
+"Float": 100.0
+},
+"in_black": {
+"Float": 0.0
+},
+"in_white": {
+"Float": 255.0
+},
+"out_black": {
+"Float": 0.0
+},
+"out_white": {
+"Float": 255.0
+}
+}
+},
+"lighting_effects": {
+"name": "Lighting Effects",
+"folder": "Video Effects/Adjust",
+"kind": "Video",
+"params": {
+"ambient": {
+"Float": 20.0
+},
+"ambient_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"bump_height": {
+"Float": 0.0
+},
+"exposure": {
+"Float": 0.0
+},
+"gloss": {
+"Float": 0.0
+},
+"l1_angle": {
+"Float": 0.0
+},
+"l1_center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"l1_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"l1_focus": {
+"Float": 50.0
+},
+"l1_intensity": {
+"Float": 20.0
+},
+"l1_major": {
+"Float": 20.0
+},
+"l1_minor": {
+"Float": 20.0
+},
+"l1_type": {
+"Choice": 3
+},
+"l2_angle": {
+"Float": 0.0
+},
+"l2_center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"l2_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"l2_focus": {
+"Float": 50.0
+},
+"l2_intensity": {
+"Float": 20.0
+},
+"l2_major": {
+"Float": 20.0
+},
+"l2_minor": {
+"Float": 20.0
+},
+"l2_type": {
+"Choice": 0
+},
+"l3_angle": {
+"Float": 0.0
+},
+"l3_center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"l3_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"l3_focus": {
+"Float": 50.0
+},
+"l3_intensity": {
+"Float": 20.0
+},
+"l3_major": {
+"Float": 20.0
+},
+"l3_minor": {
+"Float": 20.0
+},
+"l3_type": {
+"Choice": 0
+},
+"l4_angle": {
+"Float": 0.0
+},
+"l4_center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"l4_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"l4_focus": {
+"Float": 50.0
+},
+"l4_intensity": {
+"Float": 20.0
+},
+"l4_major": {
+"Float": 20.0
+},
+"l4_minor": {
+"Float": 20.0
+},
+"l4_type": {
+"Choice": 0
+},
+"l5_angle": {
+"Float": 0.0
+},
+"l5_center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"l5_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"l5_focus": {
+"Float": 50.0
+},
+"l5_intensity": {
+"Float": 20.0
+},
+"l5_major": {
+"Float": 20.0
+},
+"l5_minor": {
+"Float": 20.0
+},
+"l5_type": {
+"Choice": 0
+},
+"material": {
+"Float": 0.0
+},
+"white_high": {
+"Bool": true
+}
+}
+},
+"bokeh_blur": {
+"name": "Bokeh Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 10.0
+},
+"highlight": {
+"Float": 50.0
+},
+"rotation": {
+"Float": 0.0
+},
+"shape": {
+"Choice": 4
+},
+"threshold": {
+"Float": 80.0
+}
+}
+},
+"video_limiter": {
+"name": "Video Limiter",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"axis": {
+"Choice": 3
+},
+"clip_level": {
+"Choice": 0
+},
+"compression": {
+"Choice": 1
+},
+"gamut_warning": {
+"Bool": false
+},
+"warning_color": {
+"Color": [
+1.0,
+0.0,
+0.0,
+1.0
+]
+}
+}
+},
+"vignette": {
+"name": "Vignette",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": -50.0
+},
+"color": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+},
+"feather": {
+"Float": 50.0
+},
+"midpoint": {
+"Float": 50.0
+},
+"roundness": {
+"Float": 0.0
+}
+}
+},
+"corner_pin": {
+"name": "Corner Pin",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"lower_left": {
+"Vec2": {
+"x": 0.0,
+"y": 464.0
+}
+},
+"lower_right": {
+"Vec2": {
+"x": 832.0,
+"y": 464.0
+}
+},
+"upper_left": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"upper_right": {
+"Vec2": {
+"x": 832.0,
+"y": 0.0
+}
+}
+}
+},
+"lens_distortion": {
+"name": "Lens Distortion",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"curvature": {
+"Float": 0.0
+},
+"h_decentering": {
+"Float": 0.0
+},
+"v_decentering": {
+"Float": 0.0
+}
+}
+},
+"spherize": {
+"name": "Spherize",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"radius": {
+"Float": 0.0
+}
+}
+},
+"invert": {
+"name": "Invert",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"channel": {
+"Choice": 0
+}
+}
+},
+"rounded_crop": {
+"name": "Rounded Crop",
+"folder": "Video Effects/Image Control",
+"kind": "Video",
+"params": {
+"border": {
+"Float": 0.0
+},
+"border_color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"bottom": {
+"Float": 0.0
+},
+"feather": {
+"Float": 0.0
+},
+"left": {
+"Float": 0.0
+},
+"radius": {
+"Float": 40.0
+},
+"right": {
+"Float": 0.0
+},
+"top": {
+"Float": 0.0
+}
+}
+},
+"vr_denoise": {
+"name": "VR De-Noise",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"noise_type": {
+"Choice": 0
+},
+"show_noise": {
+"Bool": false
+}
+}
+},
+"vr_projection": {
+"name": "VR Projection",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"fov": {
+"Float": 360.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"pan": {
+"Float": 0.0
+},
+"roll": {
+"Float": 0.0
+},
+"stretch": {
+"Bool": true
+},
+"tilt": {
+"Float": 0.0
+}
+}
+},
+"color_key": {
+"name": "Color Key",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+0.0,
+0.0,
+1.0,
+1.0
+]
+},
+"feather": {
+"Float": 0.0
+},
+"thin": {
+"Float": 0.0
+},
+"tolerance": {
+"Float": 0.0
+}
+}
+},
+"echo_glow": {
+"name": "Echo Glow",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+0.85,
+0.6,
+1.0
+]
+},
+"decay": {
+"Float": 50.0
+},
+"echoes": {
+"Float": 4.0
+},
+"intensity": {
+"Float": 100.0
+},
+"radius": {
+"Float": 12.0
+},
+"spread": {
+"Float": 1.8
+},
+"threshold": {
+"Float": 60.0
+}
+}
+},
+"edge_glow": {
+"name": "Edge Glow",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+0.3,
+0.8,
+1.0,
+1.0
+]
+},
+"intensity": {
+"Float": 150.0
+},
+"only": {
+"Bool": false
+},
+"radius": {
+"Float": 10.0
+},
+"threshold": {
+"Float": 20.0
+},
+"width": {
+"Float": 2.0
+}
+}
+},
+"wonder_glow": {
+"name": "Wonder Glow",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+0.8,
+0.5,
+1.0
+]
+},
+"intensity": {
+"Float": 100.0
+},
+"mode": {
+"Choice": 0
+},
+"radius": {
+"Float": 25.0
+},
+"saturation": {
+"Float": 100.0
+},
+"threshold": {
+"Float": 60.0
+},
+"use_color": {
+"Bool": false
+}
+}
+},
+"noise": {
+"name": "Noise",
+"folder": "Video Effects/Noise & Grain",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 0.0
+},
+"clip": {
+"Bool": true
+},
+"color": {
+"Bool": true
+},
+"grain_size": {
+"Float": 1.0
+}
+}
+},
+"brush_strokes": {
+"name": "Brush Strokes",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 135.0
+},
+"blend": {
+"Float": 0.0
+},
+"density": {
+"Float": 1.0
+},
+"length": {
+"Float": 10.0
+},
+"randomness": {
+"Float": 1.0
+},
+"size": {
+"Float": 2.0
+},
+"surface": {
+"Choice": 0
+}
+}
+},
+"color_emboss": {
+"name": "Color Emboss",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 100.0
+},
+"direction": {
+"Float": 45.0
+},
+"relief": {
+"Float": 1.0
+}
+}
+},
+"find_edges": {
+"name": "Find Edges",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"invert": {
+"Bool": false
+}
+}
+},
+"posterize": {
+"name": "Posterize",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"levels": {
+"Float": 7.0
+}
+}
+},
+"roughen_edges": {
+"name": "Roughen Edges",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"border": {
+"Float": 8.0
+},
+"complexity": {
+"Float": 2.0
+},
+"edge_color": {
+"Color": [
+0.8,
+0.5,
+0.2,
+1.0
+]
+},
+"edge_type": {
+"Choice": 0
+},
+"evolution": {
+"Float": 0.0
+},
+"influence": {
+"Float": 1.0
+},
+"offset": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+},
+"scale": {
+"Float": 100.0
+},
+"seed": {
+"Float": 0.0
+},
+"sharpness": {
+"Float": 1.0
+},
+"stretch": {
+"Float": 0.0
+}
+}
+},
+"strobe": {
+"name": "Strobe Light",
+"folder": "Video Effects/Stylize",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"duration": {
+"Float": 0.05
+},
+"period": {
+"Float": 0.5
+}
+}
+},
+"posterize_time": {
+"name": "Posterize Time",
+"folder": "Video Effects/Time",
+"kind": "Video",
+"params": {
+"rate": {
+"Float": 12.0
+}
+}
+},
+"move": {
+"name": "Move",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"easing": {
+"Choice": 3
+},
+"from": {
+"Vec2": {
+"x": -100.0,
+"y": 0.0
+}
+},
+"motion_blur": {
+"Float": 0.0
+},
+"to": {
+"Vec2": {
+"x": 0.0,
+"y": 0.0
+}
+}
+}
+},
+"offset": {
+"name": "Offset",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"shift": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+}
+}
+},
+"wiggle": {
+"name": "Wiggle",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 20.0
+},
+"dimensions": {
+"Choice": 0
+},
+"frequency": {
+"Float": 2.0
+},
+"rotation": {
+"Float": 0.0
+},
+"scale": {
+"Float": 0.0
+},
+"seed": {
+"Float": 0.0
+}
+}
+},
+"cineon_converter": {
+"name": "Cineon Converter",
+"folder": "Video Effects/Utility",
+"kind": "Video",
+"params": {
+"black10": {
+"Float": 95.0
+},
+"black_internal": {
+"Float": 0.0
+},
+"conversion": {
+"Choice": 0
+},
+"gamma": {
+"Float": 1.7
+},
+"rolloff": {
+"Float": 20.0
+},
+"white10": {
+"Float": 685.0
+},
+"white_internal": {
+"Float": 255.0
+}
+}
+},
+"clone": {
+"name": "Clone",
+"folder": "Video Effects/Utility",
+"kind": "Video",
+"params": {
+"columns": {
+"Float": 2.0
+},
+"gap": {
+"Float": 0.0
+},
+"mirror": {
+"Bool": false
+},
+"rows": {
+"Float": 1.0
+}
+}
+},
+"simple_text": {
+"name": "Simple Text",
+"folder": "Video Effects/Utility",
+"kind": "Video",
+"params": {
+"alignment": {
+"Choice": 1
+},
+"bg_opacity": {
+"Float": 0.0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"font": {
+"Choice": 0
+},
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"size": {
+"Float": 64.0
+},
+"text": {
+"Text": "Simple Text"
+}
+}
+},
+"stroke": {
+"name": "Stroke",
+"folder": "Video Effects/Utility",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"only": {
+"Bool": false
+},
+"opacity": {
+"Float": 100.0
+},
+"position": {
+"Choice": 0
+},
+"width": {
+"Float": 4.0
+}
+}
+},
+"circle": {
+"name": "Circle",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"opacity": {
+"Float": 100.0
+},
+"radius": {
+"Float": 75.0
+}
+}
+},
+"echo": {
+"name": "Echo",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"count": {
+"Float": 1.0
+},
+"decay": {
+"Float": 1.0
+},
+"operator": {
+"Choice": 0
+},
+"start": {
+"Float": 1.0
+},
+"time": {
+"Float": -0.033
+}
+}
+},
+"ellipse": {
+"name": "Ellipse",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"composite": {
+"Bool": false
+},
+"height": {
+"Float": 200.0
+},
+"inside": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"outside": {
+"Color": [
+0.0,
+0.5,
+1.0,
+1.0
+]
+},
+"softness": {
+"Float": 15.0
+},
+"thickness": {
+"Float": 8.0
+},
+"width": {
+"Float": 200.0
+}
+}
+},
+"emboss": {
+"name": "Emboss",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"blend": {
+"Float": 0.0
+},
+"contrast": {
+"Float": 100.0
+},
+"direction": {
+"Float": 45.0
+},
+"relief": {
+"Float": 1.8
+}
+}
+},
+"timecode": {
+"name": "Timecode",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"opacity": {
+"Float": 100.0
+},
+"position": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"size": {
+"Float": 15.0
+}
+}
+},
+"write_on": {
+"name": "Write-on",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"brush": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"hardness": {
+"Float": 75.0
+},
+"opacity": {
+"Float": 100.0
+},
+"size": {
+"Float": 8.0
+},
+"spacing": {
+"Float": 0.01
+},
+"stroke_length": {
+"Float": 0.0
+},
+"style": {
+"Choice": 0
+}
+}
+},
+"block_dissolve": {
+"name": "Block Dissolve",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"block_h": {
+"Float": 1.0
+},
+"block_w": {
+"Float": 1.0
+},
+"completion": {
+"Float": 0.0
+},
+"feather": {
+"Float": 0.0
+},
+"soft": {
+"Bool": true
+}
+}
+},
+"tint": {
+"name": "Tint",
+"folder": "Video Effects/Color Correction",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 100.0
+},
+"black": {
+"Color": [
+0.0,
+0.0,
+0.0,
+1.0
+]
+},
+"white": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+}
+}
+},
+"mirror": {
+"name": "Mirror",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 0.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+}
+}
+},
+"twirl": {
+"name": "Twirl",
+"folder": "Video Effects/Distort",
+"kind": "Video",
+"params": {
+"angle": {
+"Float": 50.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"radius": {
+"Float": 30.0
+}
+}
+},
+"glint": {
+"name": "Glint",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"colorize": {
+"Float": 0.0
+},
+"intensity": {
+"Float": 100.0
+},
+"length": {
+"Float": 60.0
+},
+"rays": {
+"Choice": 1
+},
+"rotation": {
+"Float": 45.0
+},
+"threshold": {
+"Float": 75.0
+}
+}
+},
+"rgb_split": {
+"name": "RGB Split",
+"folder": "Video Effects/Lights & Glows",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 10.0
+},
+"angle": {
+"Float": 0.0
+},
+"blend": {
+"Float": 0.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"mode": {
+"Choice": 0
+}
+}
+},
+"shrink": {
+"name": "Shrink",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"easing": {
+"Choice": 0
+},
+"from": {
+"Float": 120.0
+},
+"to": {
+"Float": 100.0
+}
+}
+},
+"spin": {
+"name": "Spin",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 360.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"easing": {
+"Choice": 3
+},
+"scale": {
+"Float": 100.0
+}
+}
+},
+"grid": {
+"name": "Grid",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"border": {
+"Float": 2.0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"opacity": {
+"Float": 100.0
+},
+"size": {
+"Float": 60.0
+}
+}
+},
+"lightning": {
+"name": "Lightning",
+"folder": "Video Effects/Obsolete",
+"kind": "Video",
+"params": {
+"amplitude": {
+"Float": 10.0
+},
+"branching": {
+"Float": 0.3
+},
+"core": {
+"Float": 0.4
+},
+"detail": {
+"Float": 2.0
+},
+"detail_amplitude": {
+"Float": 0.3
+},
+"end": {
+"Vec2": {
+"x": 748.8000000000001,
+"y": 417.6
+}
+},
+"inside": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"mode": {
+"Choice": 1
+},
+"outside": {
+"Color": [
+0.35,
+0.3,
+1.0,
+1.0
+]
+},
+"seed": {
+"Float": 0.0
+},
+"segments": {
+"Float": 7.0
+},
+"speed": {
+"Float": 10.0
+},
+"start": {
+"Vec2": {
+"x": 83.2,
+"y": 46.400000000000006
+}
+},
+"width": {
+"Float": 10.0
+}
+}
+},
+"compound_blur": {
+"name": "Compound Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"invert": {
+"Bool": false
+},
+"layer": {
+"Choice": 0
+},
+"max": {
+"Float": 20.0
+},
+"stretch": {
+"Bool": true
+}
+}
+},
+"focus_blur": {
+"name": "Focus Blur",
+"folder": "Video Effects/Blur & Sharpen",
+"kind": "Video",
+"params": {
+"amount": {
+"Float": 20.0
+},
+"angle": {
+"Float": 0.0
+},
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"feather": {
+"Float": 200.0
+},
+"shape": {
+"Choice": 0
+},
+"show": {
+"Bool": false
+},
+"size": {
+"Float": 200.0
+}
+}
+},
+"vr_glow": {
+"name": "VR Glow",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"brightness": {
+"Float": 1.0
+},
+"frame_layout": {
+"Choice": 0
+},
+"radius": {
+"Float": 30.0
+},
+"saturation": {
+"Float": 1.0
+},
+"threshold": {
+"Float": 70.0
+},
+"tint": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"use_tint": {
+"Bool": false
+}
+}
+},
+"logo_cutout": {
+"name": "Logo Cutout",
+"folder": "Video Effects/Keying",
+"kind": "Video",
+"params": {
+"background": {
+"Choice": 0
+},
+"color": {
+"Color": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"invert": {
+"Bool": false
+},
+"softness": {
+"Float": 10.0
+},
+"threshold": {
+"Float": 5.0
+},
+"unmultiply": {
+"Bool": true
+}
+}
+},
+"grow": {
+"name": "Grow",
+"folder": "Video Effects/Transform",
+"kind": "Video",
+"params": {
+"center": {
+"Vec2": {
+"x": 416.0,
+"y": 232.0
+}
+},
+"easing": {
+"Choice": 0
+},
+"from": {
+"Float": 100.0
+},
+"to": {
+"Float": 120.0
+}
+}
+},
+"crop": {
+"name": "Crop",
+"folder": "Legacy/Video Effects",
+"kind": "Video",
+"params": {
+"bottom": {
+"Float": 0.0
+},
+"feather": {
+"Float": 0.0
+},
+"left": {
+"Float": 0.0
+},
+"right": {
+"Float": 0.0
+},
+"top": {
+"Float": 0.0
+},
+"zoom": {
+"Bool": false
+}
+}
+},
+"vr_blur": {
+"name": "VR Blur",
+"folder": "Video Effects/Immersive Video",
+"kind": "Video",
+"params": {
+"blurriness": {
+"Float": 0.0
+},
+"frame_layout": {
+"Choice": 0
+}
+}
+},
+"volume": {
+"name": "volume",
+"folder": "Built-in",
+"kind": "Audio",
+"params": {
+"bypass": {
+"Bool": false
+},
+"level": {
+"Float": 0.0
+}
+}
+},
+"channel_volume": {
+"name": "channel_volume",
+"folder": "Built-in",
+"kind": "Audio",
+"params": {
+"bypass": {
+"Bool": false
+},
+"left": {
+"Float": 0.0
+},
+"right": {
+"Float": 0.0
+}
+}
+},
+"panner": {
+"name": "panner",
+"folder": "Built-in",
+"kind": "Audio",
+"params": {
+"balance": {
+"Float": 0.0
+}
+}
+},
+"amplify": {
+"name": "Amplify",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"gain": {
+"Float": 0.0
+}
+}
+},
+"channel_mixer_a": {
+"name": "Channel Mixer",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"invert_l": {
+"Bool": false
+},
+"invert_r": {
+"Bool": false
+},
+"l_from_l": {
+"Float": 100.0
+},
+"l_from_r": {
+"Float": 0.0
+},
+"r_from_l": {
+"Float": 0.0
+},
+"r_from_r": {
+"Float": 100.0
+}
+}
+},
+"channel_volume_a": {
+"name": "Channel Volume",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"left": {
+"Float": 0.0
+},
+"right": {
+"Float": 0.0
+}
+}
+},
+"dynamics_rack": {
+"name": "Dynamics",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"comp_attack": {
+"Float": 10.0
+},
+"comp_auto": {
+"Bool": false
+},
+"comp_makeup": {
+"Float": 0.0
+},
+"comp_on": {
+"Bool": true
+},
+"comp_ratio": {
+"Float": 2.0
+},
+"comp_release": {
+"Float": 100.0
+},
+"comp_threshold": {
+"Float": -20.0
+},
+"exp_on": {
+"Bool": false
+},
+"exp_ratio": {
+"Float": 2.0
+},
+"exp_threshold": {
+"Float": -60.0
+},
+"gate_attack": {
+"Float": 2.0
+},
+"gate_hold": {
+"Float": 50.0
+},
+"gate_on": {
+"Bool": false
+},
+"gate_release": {
+"Float": 100.0
+},
+"gate_threshold": {
+"Float": -50.0
+},
+"lim_on": {
+"Bool": false
+},
+"lim_release": {
+"Float": 50.0
+},
+"lim_threshold": {
+"Float": -1.0
+},
+"output": {
+"Float": 0.0
+},
+"soft_clip": {
+"Bool": false
+}
+}
+},
+"dynamics": {
+"name": "Dynamics Processing",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"attack": {
+"Float": 10.0
+},
+"ratio": {
+"Float": 4.0
+},
+"release": {
+"Float": 100.0
+},
+"threshold": {
+"Float": -20.0
+}
+}
+},
+"hard_limiter": {
+"name": "Hard Limiter",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"boost": {
+"Float": 0.0
+},
+"lookahead": {
+"Float": 7.0
+},
+"max": {
+"Float": -0.1
+},
+"release": {
+"Float": 100.0
+}
+}
+},
+"multiband_compressor": {
+"name": "Multiband Compressor",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"b1_attack": {
+"Float": 10.0
+},
+"b1_bypass": {
+"Bool": false
+},
+"b1_gain": {
+"Float": 0.0
+},
+"b1_ratio": {
+"Float": 3.0
+},
+"b1_release": {
+"Float": 100.0
+},
+"b1_solo": {
+"Bool": false
+},
+"b1_threshold": {
+"Float": -18.0
+},
+"b2_attack": {
+"Float": 10.0
+},
+"b2_bypass": {
+"Bool": false
+},
+"b2_gain": {
+"Float": 0.0
+},
+"b2_ratio": {
+"Float": 3.0
+},
+"b2_release": {
+"Float": 100.0
+},
+"b2_solo": {
+"Bool": false
+},
+"b2_threshold": {
+"Float": -18.0
+},
+"b3_attack": {
+"Float": 10.0
+},
+"b3_bypass": {
+"Bool": false
+},
+"b3_gain": {
+"Float": 0.0
+},
+"b3_ratio": {
+"Float": 3.0
+},
+"b3_release": {
+"Float": 100.0
+},
+"b3_solo": {
+"Bool": false
+},
+"b3_threshold": {
+"Float": -18.0
+},
+"b4_attack": {
+"Float": 10.0
+},
+"b4_bypass": {
+"Bool": false
+},
+"b4_gain": {
+"Float": 0.0
+},
+"b4_ratio": {
+"Float": 3.0
+},
+"b4_release": {
+"Float": 100.0
+},
+"b4_solo": {
+"Bool": false
+},
+"b4_threshold": {
+"Float": -18.0
+},
+"lim_on": {
+"Bool": false
+},
+"lim_release": {
+"Float": 50.0
+},
+"lim_threshold": {
+"Float": -0.1
+},
+"link": {
+"Bool": true
+},
+"output": {
+"Float": 0.0
+},
+"xo1": {
+"Float": 120.0
+},
+"xo2": {
+"Float": 2000.0
+},
+"xo3": {
+"Float": 10000.0
+}
+}
+},
+"single_band_compressor": {
+"name": "Single-band Compressor",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"attack": {
+"Float": 10.0
+},
+"output": {
+"Float": 0.0
+},
+"ratio": {
+"Float": 4.0
+},
+"release": {
+"Float": 100.0
+},
+"threshold": {
+"Float": -20.0
+}
+}
+},
+"analog_delay": {
+"name": "Analog Delay",
+"folder": "Audio Effects/Delay and Echo",
+"kind": "Audio",
+"params": {
+"delay": {
+"Float": 250.0
+},
+"dry": {
+"Float": 100.0
+},
+"feedback": {
+"Float": 40.0
+},
+"mode": {
+"Choice": 0
+},
+"spread": {
+"Float": 0.0
+},
+"trash": {
+"Float": 0.0
+},
+"wet": {
+"Float": 40.0
+}
+}
+},
+"delay": {
+"name": "Delay",
+"folder": "Audio Effects/Delay and Echo",
+"kind": "Audio",
+"params": {
+"delay": {
+"Float": 1.0
+},
+"feedback": {
+"Float": 0.0
+},
+"mix": {
+"Float": 50.0
+}
+}
+},
+"multitap_delay": {
+"name": "Multitap Delay",
+"folder": "Audio Effects/Delay and Echo",
+"kind": "Audio",
+"params": {
+"delay1": {
+"Float": 250.0
+},
+"delay2": {
+"Float": 500.0
+},
+"delay3": {
+"Float": 750.0
+},
+"delay4": {
+"Float": 1000.0
+},
+"feedback1": {
+"Float": 0.0
+},
+"feedback2": {
+"Float": 0.0
+},
+"feedback3": {
+"Float": 0.0
+},
+"feedback4": {
+"Float": 0.0
+},
+"level1": {
+"Float": -6.0
+},
+"level2": {
+"Float": -9.0
+},
+"level3": {
+"Float": -12.0
+},
+"level4": {
+"Float": -15.0
+},
+"mix": {
+"Float": 50.0
+}
+}
+},
+"bandpass": {
+"name": "Bandpass",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"center": {
+"Float": 1000.0
+},
+"q": {
+"Float": 1.0
+}
+}
+},
+"bass": {
+"name": "Bass",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"boost": {
+"Float": 0.0
+}
+}
+},
+"graphic_eq": {
+"name": "Graphic Equalizer (10 Bands)",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"b1": {
+"Float": 0.0
+},
+"b10": {
+"Float": 0.0
+},
+"b2": {
+"Float": 0.0
+},
+"b3": {
+"Float": 0.0
+},
+"b4": {
+"Float": 0.0
+},
+"b5": {
+"Float": 0.0
+},
+"b6": {
+"Float": 0.0
+},
+"b7": {
+"Float": 0.0
+},
+"b8": {
+"Float": 0.0
+},
+"b9": {
+"Float": 0.0
+},
+"gain": {
+"Float": 0.0
+}
+}
+},
+"graphic_eq_20": {
+"name": "Graphic Equalizer (20 Bands)",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"b1": {
+"Float": 0.0
+},
+"b10": {
+"Float": 0.0
+},
+"b11": {
+"Float": 0.0
+},
+"b12": {
+"Float": 0.0
+},
+"b13": {
+"Float": 0.0
+},
+"b14": {
+"Float": 0.0
+},
+"b15": {
+"Float": 0.0
+},
+"b16": {
+"Float": 0.0
+},
+"b17": {
+"Float": 0.0
+},
+"b18": {
+"Float": 0.0
+},
+"b19": {
+"Float": 0.0
+},
+"b2": {
+"Float": 0.0
+},
+"b20": {
+"Float": 0.0
+},
+"b3": {
+"Float": 0.0
+},
+"b4": {
+"Float": 0.0
+},
+"b5": {
+"Float": 0.0
+},
+"b6": {
+"Float": 0.0
+},
+"b7": {
+"Float": 0.0
+},
+"b8": {
+"Float": 0.0
+},
+"b9": {
+"Float": 0.0
+},
+"gain": {
+"Float": 0.0
+}
+}
+},
+"graphic_eq_30": {
+"name": "Graphic Equalizer (30 Bands)",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"b1": {
+"Float": 0.0
+},
+"b10": {
+"Float": 0.0
+},
+"b11": {
+"Float": 0.0
+},
+"b12": {
+"Float": 0.0
+},
+"b13": {
+"Float": 0.0
+},
+"b14": {
+"Float": 0.0
+},
+"b15": {
+"Float": 0.0
+},
+"b16": {
+"Float": 0.0
+},
+"b17": {
+"Float": 0.0
+},
+"b18": {
+"Float": 0.0
+},
+"b19": {
+"Float": 0.0
+},
+"b2": {
+"Float": 0.0
+},
+"b20": {
+"Float": 0.0
+},
+"b21": {
+"Float": 0.0
+},
+"b22": {
+"Float": 0.0
+},
+"b23": {
+"Float": 0.0
+},
+"b24": {
+"Float": 0.0
+},
+"b25": {
+"Float": 0.0
+},
+"b26": {
+"Float": 0.0
+},
+"b27": {
+"Float": 0.0
+},
+"b28": {
+"Float": 0.0
+},
+"b29": {
+"Float": 0.0
+},
+"b3": {
+"Float": 0.0
+},
+"b30": {
+"Float": 0.0
+},
+"b4": {
+"Float": 0.0
+},
+"b5": {
+"Float": 0.0
+},
+"b6": {
+"Float": 0.0
+},
+"b7": {
+"Float": 0.0
+},
+"b8": {
+"Float": 0.0
+},
+"b9": {
+"Float": 0.0
+},
+"gain": {
+"Float": 0.0
+}
+}
+},
+"highpass": {
+"name": "Highpass",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"cutoff": {
+"Float": 80.0
+}
+}
+},
+"lowpass": {
+"name": "Lowpass",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"cutoff": {
+"Float": 8000.0
+}
+}
+},
+"parametric_eq": {
+"name": "Parametric Equalizer",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"b1_freq": {
+"Float": 200.0
+},
+"b1_gain": {
+"Float": 0.0
+},
+"b1_on": {
+"Bool": true
+},
+"b1_q": {
+"Float": 1.0
+},
+"b2_freq": {
+"Float": 500.0
+},
+"b2_gain": {
+"Float": 0.0
+},
+"b2_on": {
+"Bool": true
+},
+"b2_q": {
+"Float": 1.0
+},
+"b4_freq": {
+"Float": 2000.0
+},
+"b4_gain": {
+"Float": 0.0
+},
+"b4_on": {
+"Bool": true
+},
+"b4_q": {
+"Float": 1.0
+},
+"b5_freq": {
+"Float": 5000.0
+},
+"b5_gain": {
+"Float": 0.0
+},
+"b5_on": {
+"Bool": true
+},
+"b5_q": {
+"Float": 1.0
+},
+"high_freq": {
+"Float": 8000.0
+},
+"high_gain": {
+"Float": 0.0
+},
+"high_on": {
+"Bool": true
+},
+"high_q": {
+"Float": 0.71
+},
+"hp_freq": {
+"Float": 30.0
+},
+"hp_on": {
+"Bool": false
+},
+"hp_slope": {
+"Choice": 0
+},
+"low_freq": {
+"Float": 100.0
+},
+"low_gain": {
+"Float": 0.0
+},
+"low_on": {
+"Bool": true
+},
+"low_q": {
+"Float": 0.71
+},
+"lp_freq": {
+"Float": 18000.0
+},
+"lp_on": {
+"Bool": false
+},
+"lp_slope": {
+"Choice": 0
+},
+"master_gain": {
+"Float": 0.0
+},
+"mid_freq": {
+"Float": 1000.0
+},
+"mid_gain": {
+"Float": 0.0
+},
+"mid_on": {
+"Bool": true
+},
+"mid_q": {
+"Float": 1.0
+}
+}
+},
+"simple_eq": {
+"name": "Simple Parametric EQ",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"boost": {
+"Float": 0.0
+},
+"center": {
+"Float": 1000.0
+},
+"q": {
+"Float": 1.0
+}
+}
+},
+"chorus_flanger": {
+"name": "Chorus/Flanger",
+"folder": "Audio Effects/Modulation",
+"kind": "Audio",
+"params": {
+"intensity": {
+"Float": 30.0
+},
+"mix": {
+"Float": 50.0
+},
+"mode": {
+"Choice": 0
+},
+"speed": {
+"Float": 0.8
+},
+"transience": {
+"Float": 0.0
+},
+"width": {
+"Float": 50.0
+}
+}
+},
+"flanger": {
+"name": "Flanger",
+"folder": "Audio Effects/Modulation",
+"kind": "Audio",
+"params": {
+"feedback": {
+"Float": 50.0
+},
+"final_delay": {
+"Float": 5.0
+},
+"initial_delay": {
+"Float": 1.0
+},
+"inverted": {
+"Bool": false
+},
+"mix": {
+"Float": 50.0
+},
+"rate": {
+"Float": 0.5
+},
+"sinusoidal": {
+"Bool": true
+},
+"special": {
+"Bool": false
+},
+"stereo_phasing": {
+"Float": 90.0
+}
+}
+},
+"phaser": {
+"name": "Phaser",
+"folder": "Audio Effects/Modulation",
+"kind": "Audio",
+"params": {
+"depth": {
+"Float": 70.0
+},
+"feedback": {
+"Float": 0.0
+},
+"intensity": {
+"Float": 100.0
+},
+"mix": {
+"Float": 50.0
+},
+"output": {
+"Float": 0.0
+},
+"phase_diff": {
+"Float": 90.0
+},
+"rate": {
+"Float": 0.5
+},
+"stages": {
+"Float": 4.0
+},
+"upper_freq": {
+"Float": 2500.0
+}
+}
+},
+"declicker": {
+"name": "Automatic Click Remover",
+"folder": "Audio Effects/Noise Reduction/Restoration",
+"kind": "Audio",
+"params": {
+"complexity": {
+"Float": 16.0
+},
+"threshold": {
+"Float": 30.0
+}
+}
+},
+"speech_enhance": {
+"name": "Enhance Speech",
+"folder": "Audio Effects/Noise Reduction/Restoration",
+"kind": "Audio",
+"params": {
+"mix": {
+"Float": 100.0
+},
+"tone": {
+"Choice": 0
+}
+}
+},
+"binauralizer": {
+"name": "Binauralizer - Ambisonics",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"angle": {
+"Float": 30.0
+},
+"head_size": {
+"Float": 17.5
+},
+"mix": {
+"Float": 100.0
+}
+}
+},
+"guitar_suite": {
+"name": "GuitarSuite",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"amp": {
+"Choice": 1
+},
+"compressor": {
+"Float": 30.0
+},
+"dist_type": {
+"Choice": 0
+},
+"distortion": {
+"Float": 40.0
+},
+"filter": {
+"Choice": 0
+},
+"filter_freq": {
+"Float": 2000.0
+},
+"filter_res": {
+"Float": 20.0
+},
+"mix": {
+"Float": 100.0
+},
+"output": {
+"Float": 0.0
+}
+}
+},
+"mastering": {
+"name": "Mastering",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"eq_high": {
+"Float": 0.0
+},
+"eq_low": {
+"Float": 0.0
+},
+"eq_mid": {
+"Float": 0.0
+},
+"eq_mid_freq": {
+"Float": 1000.0
+},
+"exciter": {
+"Float": 0.0
+},
+"exciter_mode": {
+"Choice": 1
+},
+"loudness": {
+"Float": 0.0
+},
+"output": {
+"Float": 0.0
+},
+"reverb": {
+"Float": 0.0
+},
+"widener": {
+"Float": 100.0
+}
+}
+},
+"panner_ambisonics": {
+"name": "Panner - Ambisonics",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"pan": {
+"Float": 0.0
+},
+"roll": {
+"Float": 0.0
+},
+"tilt": {
+"Float": 0.0
+}
+}
+},
+"swap_channels": {
+"name": "Swap Channels",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {}
+},
+"vocal_enhancer": {
+"name": "Vocal Enhancer",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"mode": {
+"Choice": 0
+}
+}
+},
+"stereo_expander": {
+"name": "Stereo Expander",
+"folder": "Audio Effects/Stereo Imagery",
+"kind": "Audio",
+"params": {
+"center_pan": {
+"Float": 0.0
+},
+"expand": {
+"Float": 100.0
+}
+}
+},
+"balance_a": {
+"name": "Balance",
+"folder": "Audio Effects/Stereo Imagery",
+"kind": "Audio",
+"params": {
+"balance": {
+"Float": 0.0
+}
+}
+},
+"deesser": {
+"name": "DeEsser",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"frequency": {
+"Float": 6000.0
+},
+"reduction": {
+"Float": 8.0
+},
+"threshold": {
+"Float": -12.0
+}
+}
+},
+"tube_compressor": {
+"name": "Tube-modeled Compressor",
+"folder": "Audio Effects/Amplitude and Compression",
+"kind": "Audio",
+"params": {
+"attack": {
+"Float": 10.0
+},
+"output": {
+"Float": 0.0
+},
+"ratio": {
+"Float": 4.0
+},
+"release": {
+"Float": 100.0
+},
+"threshold": {
+"Float": -20.0
+}
+}
+},
+"fft_filter": {
+"name": "FFT Filter",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"interp": {
+"Choice": 1
+},
+"p1_freq": {
+"Float": 40.0
+},
+"p1_gain": {
+"Float": 0.0
+},
+"p2_freq": {
+"Float": 100.0
+},
+"p2_gain": {
+"Float": 0.0
+},
+"p3_freq": {
+"Float": 250.0
+},
+"p3_gain": {
+"Float": 0.0
+},
+"p4_freq": {
+"Float": 600.0
+},
+"p4_gain": {
+"Float": 0.0
+},
+"p5_freq": {
+"Float": 1500.0
+},
+"p5_gain": {
+"Float": 0.0
+},
+"p6_freq": {
+"Float": 4000.0
+},
+"p6_gain": {
+"Float": 0.0
+},
+"p7_freq": {
+"Float": 9000.0
+},
+"p7_gain": {
+"Float": 0.0
+},
+"p8_freq": {
+"Float": 16000.0
+},
+"p8_gain": {
+"Float": 0.0
+}
+}
+},
+"notch": {
+"name": "Notch Filter",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"n1_freq": {
+"Float": 60.0
+},
+"n1_gain": {
+"Float": -30.0
+},
+"n1_on": {
+"Bool": false
+},
+"n2_freq": {
+"Float": 120.0
+},
+"n2_gain": {
+"Float": -30.0
+},
+"n2_on": {
+"Bool": false
+},
+"n3_freq": {
+"Float": 180.0
+},
+"n3_gain": {
+"Float": -30.0
+},
+"n3_on": {
+"Bool": false
+},
+"n4_freq": {
+"Float": 240.0
+},
+"n4_gain": {
+"Float": -30.0
+},
+"n4_on": {
+"Bool": false
+},
+"n5_freq": {
+"Float": 300.0
+},
+"n5_gain": {
+"Float": -30.0
+},
+"n5_on": {
+"Bool": false
+},
+"n6_freq": {
+"Float": 360.0
+},
+"n6_gain": {
+"Float": -30.0
+},
+"n6_on": {
+"Bool": false
+},
+"width": {
+"Choice": 0
+}
+}
+},
+"scientific_filter": {
+"name": "Scientific Filter",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"cutoff": {
+"Float": 1000.0
+},
+"gain": {
+"Float": 0.0
+},
+"high_cutoff": {
+"Float": 4000.0
+},
+"mode": {
+"Choice": 0
+},
+"order": {
+"Float": 6.0
+},
+"ripple": {
+"Float": 1.0
+},
+"stop_atten": {
+"Float": 60.0
+},
+"type": {
+"Choice": 1
+}
+}
+},
+"simple_notch": {
+"name": "Simple Notch Filter",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"center": {
+"Float": 1000.0
+},
+"q": {
+"Float": 10.0
+}
+}
+},
+"treble": {
+"name": "Treble",
+"folder": "Audio Effects/Filter and EQ",
+"kind": "Audio",
+"params": {
+"boost": {
+"Float": 0.0
+}
+}
+},
+"dehummer": {
+"name": "DeHummer",
+"folder": "Audio Effects/Noise Reduction/Restoration",
+"kind": "Audio",
+"params": {
+"freq": {
+"Choice": 1
+},
+"gain": {
+"Float": -40.0
+},
+"harmonics": {
+"Float": 5.0
+},
+"q": {
+"Float": 30.0
+}
+}
+},
+"denoise": {
+"name": "DeNoise",
+"folder": "Audio Effects/Noise Reduction/Restoration",
+"kind": "Audio",
+"params": {
+"amount": {
+"Float": 40.0
+}
+}
+},
+"dereverb": {
+"name": "DeReverb",
+"folder": "Audio Effects/Noise Reduction/Restoration",
+"kind": "Audio",
+"params": {
+"amount": {
+"Float": 50.0
+},
+"rt60": {
+"Float": 0.8
+}
+}
+},
+"convolution_reverb": {
+"name": "Convolution Reverb",
+"folder": "Audio Effects/Reverb",
+"kind": "Audio",
+"params": {
+"damping_hf": {
+"Float": 20000.0
+},
+"damping_lf": {
+"Float": 10.0
+},
+"gain": {
+"Float": 0.0
+},
+"impulse": {
+"Choice": 1
+},
+"mix": {
+"Float": 30.0
+},
+"predelay": {
+"Float": 0.0
+},
+"room_size": {
+"Float": 100.0
+},
+"width": {
+"Float": 100.0
+}
+}
+},
+"studio_reverb": {
+"name": "Studio Reverb",
+"folder": "Audio Effects/Reverb",
+"kind": "Audio",
+"params": {
+"damping": {
+"Float": 50.0
+},
+"decay": {
+"Float": 50.0
+},
+"dry": {
+"Float": 90.0
+},
+"room": {
+"Float": 50.0
+},
+"wet": {
+"Float": 35.0
+}
+}
+},
+"surround_reverb": {
+"name": "Surround Reverb",
+"folder": "Audio Effects/Reverb",
+"kind": "Audio",
+"params": {
+"center_input": {
+"Float": 100.0
+},
+"damping": {
+"Float": 40.0
+},
+"decay": {
+"Float": 1.5
+},
+"dry": {
+"Float": 80.0
+},
+"early": {
+"Float": 40.0
+},
+"high_cut": {
+"Float": 12000.0
+},
+"low_cut": {
+"Float": 20.0
+},
+"predelay": {
+"Float": 20.0
+},
+"room_size": {
+"Float": 50.0
+},
+"wet": {
+"Float": 30.0
+},
+"width": {
+"Float": 100.0
+}
+}
+},
+"fill_left": {
+"name": "Fill Left with Right",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {}
+},
+"fill_right": {
+"name": "Fill Right with Left",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {}
+},
+"invert_a": {
+"name": "Invert",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {}
+},
+"loudness_radar": {
+"name": "Loudness Meter",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"target": {
+"Float": -23.0
+}
+}
+},
+"stereo_width": {
+"name": "Stereo Width",
+"folder": "Audio Effects/Stereo Imagery",
+"kind": "Audio",
+"params": {
+"width": {
+"Float": 100.0
+}
+}
+},
+"pitch_shifter": {
+"name": "Pitch Shifter",
+"folder": "Audio Effects/Time and Pitch",
+"kind": "Audio",
+"params": {
+"cents": {
+"Float": 0.0
+},
+"semitones": {
+"Float": 0.0
+}
+}
+},
+"mute": {
+"name": "Mute",
+"folder": "Audio Effects/Time and Pitch",
+"kind": "Audio",
+"params": {
+"mute": {
+"Bool": false
+}
+}
+},
+"volume_a": {
+"name": "Volume",
+"folder": "Audio Effects/Time and Pitch",
+"kind": "Audio",
+"params": {
+"bypass": {
+"Bool": false
+},
+"level": {
+"Float": 0.0
+}
+}
+},
+"distortion": {
+"name": "Distortion",
+"folder": "Audio Effects/Special",
+"kind": "Audio",
+"params": {
+"curve": {
+"Choice": 0
+},
+"drive": {
+"Float": 12.0
+},
+"mix": {
+"Float": 100.0
+},
+"output": {
+"Float": 0.0
+},
+"symmetry": {
+"Float": 0.0
+},
+"tone": {
+"Float": 20000.0
+}
+}
+},
+"constant_power": {
+"name": "Constant Power",
+"folder": "Audio Transitions/Crossfade",
+"kind": "Transition",
+"params": {}
+},
+"constant_gain": {
+"name": "Constant Gain",
+"folder": "Audio Transitions/Crossfade",
+"kind": "Transition",
+"params": {}
+},
+"exponential_fade": {
+"name": "Exponential Fade",
+"folder": "Audio Transitions/Crossfade",
+"kind": "Transition",
+"params": {}
+},
+"travel_motion": {
+"name": "Travel Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"additive_dissolve": {
+"name": "Additive Dissolve",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"burn_alpha": {
+"name": "Burn Alpha",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"dip_to_black": {
+"name": "Dip to Black",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"luma_fade": {
+"name": "Luma Fade",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"mosaic_transition": {
+"name": "Mosaic",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"chaos": {
+"name": "Chaos",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"earthquake": {
+"name": "Earthquake",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"glass": {
+"name": "Glass",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"kaleidoscope": {
+"name": "Kaleidoscope",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"vhs_damage": {
+"name": "VHS Damage",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"vr_chroma_leaks": {
+"name": "VR Chroma Leaks",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"vr_gradient_wipe": {
+"name": "VR Gradient Wipe",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"vr_light_leaks": {
+"name": "VR Light Leaks",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"vr_light_rays": {
+"name": "VR Light Rays",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"vr_random_blocks": {
+"name": "VR Random Blocks",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"vr_spherical_blur": {
+"name": "VR Spherical Blur",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"burn_chroma": {
+"name": "Burn Chroma",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"chroma_leak": {
+"name": "Chroma Leak",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"directional_blur_transition": {
+"name": "Directional Blur",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"flare": {
+"name": "Flare",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"flash": {
+"name": "Flash",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"light_leak": {
+"name": "Light Leak",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"radial_blur": {
+"name": "Radial Blur",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"ray": {
+"name": "Ray",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"solarize": {
+"name": "Solarize",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"motion_camera": {
+"name": "Motion Camera",
+"folder": "Video Transitions/Smart Tools",
+"kind": "Transition",
+"params": {}
+},
+"shape_dissolve": {
+"name": "Shape Dissolve",
+"folder": "Video Transitions/Smart Tools",
+"kind": "Transition",
+"params": {}
+},
+"shape_flow": {
+"name": "Shape Flow",
+"folder": "Video Transitions/Smart Tools",
+"kind": "Transition",
+"params": {}
+},
+"text_animator": {
+"name": "Text Animator",
+"folder": "Video Transitions/Text",
+"kind": "Transition",
+"params": {}
+},
+"spinback_3d": {
+"name": "3D Spinback",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"frame": {
+"name": "Frame",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"page_peel": {
+"name": "Page Peel",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"wave": {
+"name": "Wave",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"linear_wipe": {
+"name": "Linear Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"panel_wipe": {
+"name": "Panel Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"plateau_wipe": {
+"name": "Plateau Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"radial_wipe": {
+"name": "Radial Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"star_wipe": {
+"name": "Star Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"blur_dissolve": {
+"name": "Blur Dissolve",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"cross_dissolve": {
+"name": "Cross Dissolve",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"dip_to_white": {
+"name": "Dip to White",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"film_dissolve": {
+"name": "Film Dissolve",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"flicker": {
+"name": "Flicker",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"grunge": {
+"name": "Grunge",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"tv_power": {
+"name": "TV Power",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"vr_iris_wipe": {
+"name": "VR Iris Wipe",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"lens_blur": {
+"name": "Lens Blur",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"light_sweep": {
+"name": "Light Sweep",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"stripe": {
+"name": "Stripe",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"slide": {
+"name": "Slide",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"stretch": {
+"name": "Stretch",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"motion_tween": {
+"name": "Motion Tween",
+"folder": "Video Transitions/Smart Tools",
+"kind": "Transition",
+"params": {}
+},
+"typewriter": {
+"name": "Typewriter",
+"folder": "Video Transitions/Text",
+"kind": "Transition",
+"params": {}
+},
+"louver": {
+"name": "Louver",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"slice": {
+"name": "Slice",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"clock_wipe": {
+"name": "Clock Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"neon_wipe": {
+"name": "Neon Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"soft_wipe": {
+"name": "Soft Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"stretch_wipe": {
+"name": "Stretch Wipe",
+"folder": "Video Transitions/Wipe",
+"kind": "Transition",
+"params": {}
+},
+"block_motion": {
+"name": "Block Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"flip_motion": {
+"name": "Flip Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"fold_motion": {
+"name": "Fold Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"pop_motion": {
+"name": "Pop Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"pull_motion": {
+"name": "Pull Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"spin_motion": {
+"name": "Spin Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"spring_motion": {
+"name": "Spring Motion",
+"folder": "Video Transitions/Animation",
+"kind": "Transition",
+"params": {}
+},
+"dip_to_color": {
+"name": "Dip to Color",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"glitch": {
+"name": "Glitch",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"liquid_distortion": {
+"name": "Liquid Distortion",
+"folder": "Video Transitions/Grunge & Distort",
+"kind": "Transition",
+"params": {}
+},
+"vr_mobius_zoom": {
+"name": "VR Mobius Zoom",
+"folder": "Video Transitions/Immersive Video",
+"kind": "Transition",
+"params": {}
+},
+"film_roll": {
+"name": "Film Roll",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"split": {
+"name": "Split",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"whip": {
+"name": "Whip",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"spin_3d": {
+"name": "3D Spin",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"mirror_transition": {
+"name": "Mirror",
+"folder": "Video Transitions/Transformers",
+"kind": "Transition",
+"params": {}
+},
+"morph_cut": {
+"name": "Morph Cut",
+"folder": "Video Transitions/Dissolve",
+"kind": "Transition",
+"params": {}
+},
+"cross_zoom": {
+"name": "Cross Zoom",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"glow": {
+"name": "Glow",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"phosphor": {
+"name": "Phosphor",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"zoom_blur": {
+"name": "Zoom Blur",
+"folder": "Video Transitions/Lights & Blurs",
+"kind": "Transition",
+"params": {}
+},
+"roll_3d": {
+"name": "3D Roll",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"roll": {
+"name": "Roll",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+},
+"push": {
+"name": "Push",
+"folder": "Video Transitions/Slide",
+"kind": "Transition",
+"params": {}
+}
+}
